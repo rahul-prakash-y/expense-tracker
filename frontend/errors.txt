@@ -1,0 +1,15 @@
+src/App.tsx(1,46): error TS2307: Cannot find module 'react-router-dom' or its corresponding type declarations.
+src/components/Dashboard/RecentTransactions.tsx(13,3): error TS6133: 'MoreHorizontal' is declared but its value is never read.
+src/components/Dashboard/SummaryCards.tsx(5,3): error TS6133: 'calculatePercentageChange' is declared but its value is never read.
+src/components/Dashboard/SummaryCards.tsx(7,36): error TS6133: 'DollarSign' is declared but its value is never read.
+src/components/Layout/Layout.tsx(2,35): error TS2307: Cannot find module 'react-router-dom' or its corresponding type declarations.
+src/components/Transactions/TransactionForm.tsx(84,55): error TS2322: Type 'string' is not assignable to type 'TransactionType'.
+src/components/Transactions/TransactionList.tsx(6,1): error TS6133: 'Button' is declared but its value is never read.
+src/components/Transactions/TransactionList.tsx(7,18): error TS6133: 'Edit' is declared but its value is never read.
+src/components/Transactions/TransactionList.tsx(7,24): error TS6133: 'Filter' is declared but its value is never read.
+src/components/ui/ToastContainer.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/ui/ToastContainer.tsx(2,25): error TS6133: 'ToastType' is declared but its value is never read.
+src/pages/Analytics.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/pages/Dashboard.tsx(9,1): error TS6133: 'Card' is declared but its value is never read.
+src/pages/Dashboard.tsx(10,1): error TS6133: 'EmptyState' is declared but its value is never read.
+src/pages/Dashboard.tsx(11,1): error TS6133: 'BarChart3' is declared but its value is never read.
